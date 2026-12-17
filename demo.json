@@ -1,0 +1,42 @@
+{
+  "enroll": [
+    {
+      "name": "Barack Obama",
+      "image": "demo/Barak Obama.jpeg"
+    },
+    {
+      "name": "Joe Biden",
+      "image": "demo/joe_biden.jpeg"
+    }
+  ],
+  "test": [
+    {
+      "name": "Barack Obama",
+      "kind": "independent",
+      "image": "demo/obama2.jpg"
+    },
+    {
+      "name": "Joe Biden",
+      "kind": "independent",
+      "image": "demo/joe_biden_2.jpeg"
+    },
+    {
+      "name": null,
+      "kind": "unknown",
+      "image": "demo/narendra_modi.jpeg",
+      "note": "Narendra Modi"
+    },
+    {
+      "name": null,
+      "kind": "unknown",
+      "image": "demo/alex-lacamoire.png",
+      "note": "Alex Lacamoire"
+    },
+    {
+      "name": null,
+      "kind": "invalid",
+      "image": "demo/no_face.png",
+      "note": "Без обличчя"
+    }
+  ]
+}

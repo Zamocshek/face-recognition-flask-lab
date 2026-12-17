@@ -1,0 +1,81 @@
+{
+  "enrolled": [
+    {
+      "name": "Barack Obama",
+      "image": "demo/Barak Obama.jpeg"
+    },
+    {
+      "name": "Joe Biden",
+      "image": "demo/joe_biden.jpeg"
+    }
+  ],
+  "cases": [
+    {
+      "name": "Barack Obama",
+      "kind": "independent",
+      "image": "demo/obama2.jpg",
+      "prediction": "Barack Obama",
+      "http": 200,
+      "confidence": 87.0,
+      "distance": 0.07062858376027198,
+      "correct": true
+    },
+    {
+      "name": "Joe Biden",
+      "kind": "independent",
+      "image": "demo/joe_biden_2.jpeg",
+      "prediction": "Joe Biden",
+      "http": 200,
+      "confidence": 87.0,
+      "distance": 0.06991647720480143,
+      "correct": true
+    },
+    {
+      "name": null,
+      "kind": "unknown",
+      "image": "demo/narendra_modi.jpeg",
+      "note": "Narendra Modi",
+      "prediction": null,
+      "http": 200,
+      "confidence": null,
+      "distance": null,
+      "correct": true
+    },
+    {
+      "name": null,
+      "kind": "unknown",
+      "image": "demo/alex-lacamoire.png",
+      "note": "Alex Lacamoire",
+      "prediction": null,
+      "http": 200,
+      "confidence": null,
+      "distance": null,
+      "correct": true
+    },
+    {
+      "name": null,
+      "kind": "invalid",
+      "image": "demo/no_face.png",
+      "note": "Без обличчя",
+      "prediction": null,
+      "http": 400,
+      "confidence": null,
+      "distance": null,
+      "correct": true
+    }
+  ],
+  "metrics": {
+    "independent": {
+      "correct": 2,
+      "total": 2
+    },
+    "unknown": {
+      "correct": 2,
+      "total": 2
+    },
+    "invalid": {
+      "correct": 1,
+      "total": 1
+    }
+  }
+}

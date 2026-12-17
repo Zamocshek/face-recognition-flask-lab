@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Розпізнавання облич</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Розпізнавання облич</h1>
+      <p>Додайте зразок і перевірте, чи система впізнає людину на іншому фото.</p>
+      <span class="sample-count">Зразків у базі <strong id="sample-count">{{ count }}</strong></span>
+    </header>
+    <div class="row g-4">
+      <section class="col-md-6" aria-labelledby="enroll-title">
+        <div class="card">
+          <h2 id="enroll-title">Додати до бази</h2>
+          <form id="addFaceForm" action="/" method="post" enctype="multipart/form-data">
+            <label for="label">Ім’я або мітка</label>
+            <input id="label" name="name" class="form-control" maxlength="80" required>
+            <label for="sample">Фото зі зразком</label>
+            <input id="sample" name="image" class="form-control" type="file" accept="image/*" required>
+            <div class="preview"><img id="addPhoto" alt="Вибраний зразок" hidden></div>
+            <button type="submit" class="btn btn-primary">Додати зразок</button>
+          </form>
+          <output id="addResult" class="result" aria-live="polite">Готово до додавання.</output>
+        </div>
+      </section>
+      <section class="col-md-6" aria-labelledby="recognize-title">
+        <div class="card">
+          <h2 id="recognize-title">Перевірити фото</h2>
+          <form id="recognizeFaceForm" action="/recognize" method="post" enctype="multipart/form-data">
+            <label for="probe">Фото для розпізнавання</label>
+            <input id="probe" name="image" class="form-control" type="file" accept="image/*" required>
+            <div class="preview"><img id="recognizePhoto" alt="Вибране тестове фото" hidden></div>
+            <button type="submit" class="btn btn-primary">Розпізнати обличчя</button>
+          </form>
+          <output id="recognitionResult" class="result" aria-live="polite">Завантажте тестове фото.</output>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

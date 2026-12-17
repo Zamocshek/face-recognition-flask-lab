@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+/facedata/
+/uploads/
+/faculty/
+/demo-results.json
